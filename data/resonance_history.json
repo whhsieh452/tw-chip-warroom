@@ -1,0 +1,3739 @@
+{
+  "2026/12/17": [
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 4480.0,
+      "entryChgPct": -0.33,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "⚡ 營收爆發"
+      ]
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 255.5,
+      "entryChgPct": 9.89,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "📈 法人連買≥3日"
+      ]
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 216.0,
+      "entryChgPct": 1.89,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 706.0,
+      "entryChgPct": 2.77,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 130.5,
+      "entryChgPct": 6.53,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 213.5,
+      "entryChgPct": 9.77,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 168.0,
+      "entryChgPct": 9.8,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買"
+      ]
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 534.0,
+      "entryChgPct": 7.88,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 584.0,
+      "entryChgPct": 9.98,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 186.0,
+      "entryChgPct": 4.79,
+      "signalCount": 3,
+      "signals": [
+        "🧹 融資減+法人買",
+        "📊 量增前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "8932",
+      "name": "智通*",
+      "market": "上櫃",
+      "sector": "數位雲端",
+      "entryClose": 32.7,
+      "entryChgPct": -2.97,
+      "signalCount": 3,
+      "signals": [
+        "🧹 融資減+法人買",
+        "📊 量增前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "sector": "數位雲端",
+      "entryClose": 507.0,
+      "entryChgPct": 9.98,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 171.0,
+      "entryChgPct": -1.44,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2451",
+      "name": "創見",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 264.5,
+      "entryChgPct": 9.98,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6614",
+      "name": "資拓宏宇",
+      "market": "上市",
+      "sector": "數位雲端",
+      "entryClose": 81.6,
+      "entryChgPct": 9.97,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1035.0,
+      "entryChgPct": 6.59,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 58.7,
+      "entryChgPct": 5.39,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買"
+      ]
+    },
+    {
+      "code": "2615",
+      "name": "萬海",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 99.4,
+      "entryChgPct": 6.88,
+      "signalCount": 2,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 297.5,
+      "entryChgPct": 7.79,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 252.0,
+      "entryChgPct": 3.49,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 270.5,
+      "entryChgPct": 2.46,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 112.0,
+      "entryChgPct": 6.67,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 101.0,
+      "entryChgPct": 0.5,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🛡️ 高息低PE"
+      ]
+    },
+    {
+      "code": "6199",
+      "name": "天品",
+      "market": "上櫃",
+      "sector": "其他",
+      "entryClose": 184.0,
+      "entryChgPct": 0.82,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6949",
+      "name": "沛爾*-創",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 46.2,
+      "entryChgPct": 10.0,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "9910",
+      "name": "豐泰",
+      "market": "上市",
+      "sector": "運動休閒",
+      "entryClose": 57.1,
+      "entryChgPct": 6.73,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6166",
+      "name": "凌華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 115.5,
+      "entryChgPct": 10.0,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5258",
+      "name": "虹堡",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 51.8,
+      "entryChgPct": 9.98,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "2471",
+      "name": "資通",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 99.2,
+      "entryChgPct": -1.78,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "7710",
+      "name": "東擎科技",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 121.0,
+      "entryChgPct": 10.0,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 94.0,
+      "entryChgPct": 0.21,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2033",
+      "name": "佳大",
+      "market": "上市",
+      "sector": "鋼鐵工業",
+      "entryClose": 73.5,
+      "entryChgPct": 6.06,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1319",
+      "name": "東陽",
+      "market": "上市",
+      "sector": "汽車工業",
+      "entryClose": 72.3,
+      "entryChgPct": 2.26,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2211",
+      "name": "長榮鋼",
+      "market": "上市",
+      "sector": "鋼鐵工業",
+      "entryClose": 76.0,
+      "entryChgPct": 5.56,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "8374",
+      "name": "羅昇",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 67.6,
+      "entryChgPct": 9.92,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2072",
+      "name": "世紀能源",
+      "market": "上市",
+      "sector": "綠能環保",
+      "entryClose": 79.8,
+      "entryChgPct": 2.57,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2504",
+      "name": "國產",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 32.4,
+      "entryChgPct": 1.57,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6412",
+      "name": "群電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 51.5,
+      "entryChgPct": 3.1,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5212",
+      "name": "凌網",
+      "market": "上櫃",
+      "sector": "資訊服務業",
+      "entryClose": 57.2,
+      "entryChgPct": 10.0,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6550",
+      "name": "北極星藥業-KY",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 17.35,
+      "entryChgPct": 9.81,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3219",
+      "name": "倚強科",
+      "market": "上櫃",
+      "sector": "其他電子業",
+      "entryClose": 73.2,
+      "entryChgPct": 5.32,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2539",
+      "name": "櫻花建",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 27.25,
+      "entryChgPct": 0.74,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6005",
+      "name": "群益證",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 23.65,
+      "entryChgPct": 3.05,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5523",
+      "name": "豐謙",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 36.0,
+      "entryChgPct": 2.27,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1436",
+      "name": "華友聯",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 31.85,
+      "entryChgPct": -0.47,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "8477",
+      "name": "創業家",
+      "market": "上櫃",
+      "sector": "數位雲端",
+      "entryClose": 12.75,
+      "entryChgPct": -2.3,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2540",
+      "name": "愛山林",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 45.55,
+      "entryChgPct": -0.33,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 767.0,
+      "entryChgPct": 1.19,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2221",
+      "name": "大甲",
+      "market": "上櫃",
+      "sector": "其他",
+      "entryClose": 137.0,
+      "entryChgPct": 0.37,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    }
+  ],
+  "2026/12/18": [
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 252.0,
+      "entryChgPct": -1.37,
+      "signalCount": 5,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 4585.0,
+      "entryChgPct": 2.34,
+      "signalCount": 5,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 198.5,
+      "entryChgPct": 9.97,
+      "signalCount": 5,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🔥 周轉前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 586.0,
+      "entryChgPct": 0.17,
+      "signalCount": 4,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 318.0,
+      "entryChgPct": 1.6,
+      "signalCount": 4,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🎯 高券資比",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 348.0,
+      "entryChgPct": 8.58,
+      "signalCount": 4,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2451",
+      "name": "創見",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 260.5,
+      "entryChgPct": -1.51,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 106.5,
+      "entryChgPct": 5.45,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🛡️ 高息低PE",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 776.0,
+      "entryChgPct": 9.92,
+      "signalCount": 4,
+      "signals": [
+        "🚀 創20日新高",
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2465",
+      "name": "麗臺",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 112.5,
+      "entryChgPct": 9.76,
+      "signalCount": 4,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20",
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 222.5,
+      "entryChgPct": 3.01,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1050.0,
+      "entryChgPct": 1.45,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 5425.0,
+      "entryChgPct": -1.45,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 1600.0,
+      "entryChgPct": 2.24,
+      "signalCount": 3,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🛡️ 高息低PE",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 281.0,
+      "entryChgPct": 3.88,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 194.0,
+      "entryChgPct": 4.3,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 288.0,
+      "entryChgPct": 9.92,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 6760.0,
+      "entryChgPct": -1.96,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 172.5,
+      "entryChgPct": 0.88,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3005",
+      "name": "神基",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 110.0,
+      "entryChgPct": 0.0,
+      "signalCount": 3,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "7767",
+      "name": "仁大資訊",
+      "market": "上櫃",
+      "sector": "資訊服務業",
+      "entryClose": 92.9,
+      "entryChgPct": -7.1,
+      "signalCount": 3,
+      "signals": [
+        "🎯 高券資比",
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "market": "上市",
+      "sector": "油電燃氣業",
+      "entryClose": 54.7,
+      "entryChgPct": -0.36,
+      "signalCount": 3,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 176.5,
+      "entryChgPct": 5.06,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1476",
+      "name": "儒鴻",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 390.5,
+      "entryChgPct": -1.51,
+      "signalCount": 3,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "8996",
+      "name": "高力",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 1360.0,
+      "entryChgPct": 9.24,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2539",
+      "name": "櫻花建",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 28.85,
+      "entryChgPct": 5.87,
+      "signalCount": 3,
+      "signals": [
+        "⚡ 營收爆發",
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 2125.0,
+      "entryChgPct": 1.67,
+      "signalCount": 2,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 1840.0,
+      "entryChgPct": 0.55,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 148.5,
+      "entryChgPct": 3.12,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買"
+      ]
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1770.0,
+      "entryChgPct": 2.61,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 128.5,
+      "entryChgPct": 1.18,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 193.0,
+      "entryChgPct": 0.26,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "1519",
+      "name": "華城",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 617.0,
+      "entryChgPct": 5.65,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 115.5,
+      "entryChgPct": 3.12,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 85.2,
+      "entryChgPct": 0.59,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 28.05,
+      "entryChgPct": 2.94,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4540",
+      "name": "全球傳動",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 63.1,
+      "entryChgPct": 9.93,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 238.0,
+      "entryChgPct": -0.42,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 300.0,
+      "entryChgPct": 0.84,
+      "signalCount": 2,
+      "signals": [
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 768.0,
+      "entryChgPct": 1.19,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6614",
+      "name": "資拓宏宇",
+      "market": "上市",
+      "sector": "數位雲端",
+      "entryClose": 78.1,
+      "entryChgPct": -4.29,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2851",
+      "name": "中再保",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 42.15,
+      "entryChgPct": -1.4,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "5258",
+      "name": "虹堡",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 56.9,
+      "entryChgPct": 9.85,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6166",
+      "name": "凌華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 127.0,
+      "entryChgPct": 9.96,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1102",
+      "name": "亞泥",
+      "market": "上市",
+      "sector": "水泥工業",
+      "entryClose": 32.3,
+      "entryChgPct": 1.73,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "4566",
+      "name": "時碩工業",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 75.9,
+      "entryChgPct": 10.0,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 94.6,
+      "entryChgPct": 0.64,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 188.0,
+      "entryChgPct": -0.53,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "9921",
+      "name": "巨大",
+      "market": "上市",
+      "sector": "運動休閒",
+      "entryClose": 93.3,
+      "entryChgPct": 9.89,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "5522",
+      "name": "遠雄",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 64.4,
+      "entryChgPct": 4.55,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 187.0,
+      "entryChgPct": -3.36,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3219",
+      "name": "倚強科",
+      "market": "上櫃",
+      "sector": "其他電子業",
+      "entryClose": 72.7,
+      "entryChgPct": -0.68,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3703",
+      "name": "欣陸",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 21.75,
+      "entryChgPct": -0.23,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2258",
+      "name": "鴻華先進-創",
+      "market": "上市",
+      "sector": "汽車工業",
+      "entryClose": 26.65,
+      "entryChgPct": 3.29,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "4162",
+      "name": "智擎",
+      "market": "上櫃",
+      "sector": "生技醫療業",
+      "entryClose": 54.7,
+      "entryChgPct": -1.26,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2072",
+      "name": "世紀能源",
+      "market": "上市",
+      "sector": "綠能環保",
+      "entryClose": 78.4,
+      "entryChgPct": -1.75,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6171",
+      "name": "大城地產",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 22.15,
+      "entryChgPct": 1.14,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2506",
+      "name": "太設",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 8.22,
+      "entryChgPct": 0.49,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "8477",
+      "name": "創業家",
+      "market": "上櫃",
+      "sector": "數位雲端",
+      "entryClose": 12.45,
+      "entryChgPct": -2.35,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5529",
+      "name": "鉅陞",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 17.65,
+      "entryChgPct": -4.08,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2849",
+      "name": "安泰銀",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 19.95,
+      "entryChgPct": 5.0,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2504",
+      "name": "國產",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 32.2,
+      "entryChgPct": -0.62,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2033",
+      "name": "佳大",
+      "market": "上市",
+      "sector": "鋼鐵工業",
+      "entryClose": 69.1,
+      "entryChgPct": -5.99,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 21.3,
+      "entryChgPct": -1.62,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3441",
+      "name": "聯一光電",
+      "market": "上櫃",
+      "sector": "光電業",
+      "entryClose": 144.0,
+      "entryChgPct": -9.72,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "sector": "數位雲端",
+      "entryClose": 516.0,
+      "entryChgPct": 1.78,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2468",
+      "name": "華經",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 71.1,
+      "entryChgPct": -4.31,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    }
+  ],
+  "2026/12/21": [
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 277.0,
+      "entryChgPct": 9.92,
+      "signalCount": 5,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 382.5,
+      "entryChgPct": 9.91,
+      "signalCount": 5,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3005",
+      "name": "神基",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 121.0,
+      "entryChgPct": 10.0,
+      "signalCount": 5,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2451",
+      "name": "創見",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 280.5,
+      "entryChgPct": 7.68,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 1675.0,
+      "entryChgPct": 4.69,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買",
+        "🛡️ 高息低PE",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 329.5,
+      "entryChgPct": 3.62,
+      "signalCount": 4,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🎯 高券資比",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 172.5,
+      "entryChgPct": 0.0,
+      "signalCount": 4,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 299.5,
+      "entryChgPct": 3.63,
+      "signalCount": 4,
+      "signals": [
+        "🧹 融資減+法人買",
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4576",
+      "name": "大銀微系統",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 311.0,
+      "entryChgPct": 7.99,
+      "signalCount": 4,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 4695.0,
+      "entryChgPct": 2.4,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 2195.0,
+      "entryChgPct": 3.29,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1110.0,
+      "entryChgPct": 5.71,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 6800.0,
+      "entryChgPct": 0.59,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 285.5,
+      "entryChgPct": 1.6,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 262.0,
+      "entryChgPct": 4.17,
+      "signalCount": 3,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 172.5,
+      "entryChgPct": 9.87,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "sector": "數位雲端",
+      "entryClose": 567.0,
+      "entryChgPct": 9.88,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 107.0,
+      "entryChgPct": 0.47,
+      "signalCount": 3,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 172.0,
+      "entryChgPct": -2.55,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 195.5,
+      "entryChgPct": -1.51,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🔥 周轉前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1476",
+      "name": "儒鴻",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 390.5,
+      "entryChgPct": 0.0,
+      "signalCount": 3,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "market": "上市",
+      "sector": "油電燃氣業",
+      "entryClose": 54.9,
+      "entryChgPct": 0.37,
+      "signalCount": 3,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3051",
+      "name": "力特",
+      "market": "上市",
+      "sector": "光電業",
+      "entryClose": 28.95,
+      "entryChgPct": 1.58,
+      "signalCount": 3,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6214",
+      "name": "精誠",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 211.0,
+      "entryChgPct": 9.9,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5490",
+      "name": "同亨",
+      "market": "上櫃",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 53.0,
+      "entryChgPct": 4.95,
+      "signalCount": 3,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 853.0,
+      "entryChgPct": 9.92,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2535",
+      "name": "達欣工",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 90.6,
+      "entryChgPct": 5.23,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 548.0,
+      "entryChgPct": 4.18,
+      "signalCount": 2,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 228.0,
+      "entryChgPct": 2.47,
+      "signalCount": 2,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 88.6,
+      "entryChgPct": 3.02,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 1530.0,
+      "entryChgPct": 1.66,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "⚡ 營收爆發"
+      ]
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 1290.0,
+      "entryChgPct": 5.31,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日"
+      ]
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 127.5,
+      "entryChgPct": -0.78,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 103.5,
+      "entryChgPct": 1.97,
+      "signalCount": 2,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6505",
+      "name": "台塑化",
+      "market": "上市",
+      "sector": "油電燃氣業",
+      "entryClose": 73.0,
+      "entryChgPct": 0.97,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6166",
+      "name": "凌華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 139.5,
+      "entryChgPct": 9.84,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1805.0,
+      "entryChgPct": 1.98,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 238.0,
+      "entryChgPct": 0.0,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3227",
+      "name": "原相",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 208.0,
+      "entryChgPct": 8.9,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 841.0,
+      "entryChgPct": 9.93,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3704",
+      "name": "合勤控",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 50.8,
+      "entryChgPct": 9.84,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6199",
+      "name": "天品",
+      "market": "上櫃",
+      "sector": "其他",
+      "entryClose": 187.0,
+      "entryChgPct": 1.91,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 215.5,
+      "entryChgPct": 2.13,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 21.9,
+      "entryChgPct": 2.82,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 112.5,
+      "entryChgPct": 9.76,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 192.5,
+      "entryChgPct": 2.94,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 96.6,
+      "entryChgPct": 2.11,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2851",
+      "name": "中再保",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 42.3,
+      "entryChgPct": 0.36,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2359",
+      "name": "所羅門",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 120.0,
+      "entryChgPct": 3.45,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "4540",
+      "name": "全球傳動",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 66.7,
+      "entryChgPct": 5.71,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2393",
+      "name": "億光",
+      "market": "上市",
+      "sector": "光電業",
+      "entryClose": 60.1,
+      "entryChgPct": 3.09,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "8234",
+      "name": "新漢",
+      "market": "上櫃",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 82.8,
+      "entryChgPct": 5.61,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "5522",
+      "name": "遠雄",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 64.8,
+      "entryChgPct": 0.62,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2539",
+      "name": "櫻花建",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 29.3,
+      "entryChgPct": 1.56,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2072",
+      "name": "世紀能源",
+      "market": "上市",
+      "sector": "綠能環保",
+      "entryClose": 81.8,
+      "entryChgPct": 4.34,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6183",
+      "name": "關貿",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 115.5,
+      "entryChgPct": 10.0,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "market": "上市",
+      "sector": "塑膠工業",
+      "entryClose": 61.1,
+      "entryChgPct": 5.89,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6177",
+      "name": "達麗",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 41.9,
+      "entryChgPct": 2.44,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2211",
+      "name": "長榮鋼",
+      "market": "上市",
+      "sector": "鋼鐵工業",
+      "entryClose": 76.4,
+      "entryChgPct": 1.6,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3219",
+      "name": "倚強科",
+      "market": "上櫃",
+      "sector": "其他電子業",
+      "entryClose": 73.5,
+      "entryChgPct": 1.1,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2258",
+      "name": "鴻華先進-創",
+      "market": "上市",
+      "sector": "汽車工業",
+      "entryClose": 26.7,
+      "entryChgPct": 0.19,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "7805",
+      "name": "威聯通",
+      "market": "上櫃",
+      "sector": "數位雲端",
+      "entryClose": 397.0,
+      "entryChgPct": 9.97,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2504",
+      "name": "國產",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 32.5,
+      "entryChgPct": 0.93,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "1436",
+      "name": "華友聯",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 33.05,
+      "entryChgPct": 0.46,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2530",
+      "name": "華建",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 17.6,
+      "entryChgPct": 1.44,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6581",
+      "name": "鋼聯",
+      "market": "上市",
+      "sector": "綠能環保",
+      "entryClose": 108.5,
+      "entryChgPct": -0.91,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5523",
+      "name": "豐謙",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 36.9,
+      "entryChgPct": 5.28,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5529",
+      "name": "鉅陞",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 18.1,
+      "entryChgPct": 2.55,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3266",
+      "name": "昇陽",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 13.25,
+      "entryChgPct": 1.15,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6171",
+      "name": "大城地產",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 22.25,
+      "entryChgPct": 0.45,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2033",
+      "name": "佳大",
+      "market": "上市",
+      "sector": "鋼鐵工業",
+      "entryClose": 68.8,
+      "entryChgPct": -0.43,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2405",
+      "name": "輔信",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 14.75,
+      "entryChgPct": 9.67,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "2468",
+      "name": "華經",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 71.7,
+      "entryChgPct": 0.84,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 202.0,
+      "entryChgPct": 7.45,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 292.0,
+      "entryChgPct": -2.67,
+      "signalCount": 2,
+      "signals": [
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 188.5,
+      "entryChgPct": -2.84,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 86.1,
+      "entryChgPct": 1.06,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3029",
+      "name": "零壹",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 171.5,
+      "entryChgPct": 6.19,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 111.0,
+      "entryChgPct": -3.9,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    }
+  ],
+  "2026/12/22": [
+    {
+      "code": "2451",
+      "name": "創見",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 287.5,
+      "entryChgPct": 2.5,
+      "signalCount": 6,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買",
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 4665.0,
+      "entryChgPct": -0.64,
+      "signalCount": 5,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買",
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2316",
+      "name": "楠梓電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 146.0,
+      "entryChgPct": 9.77,
+      "signalCount": 5,
+      "signals": [
+        "🚀 創20日新高",
+        "🧹 融資減+法人買",
+        "🎯 高券資比",
+        "📊 量增前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6526",
+      "name": "達發",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 925.0,
+      "entryChgPct": 9.99,
+      "signalCount": 4,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "📊 量增前20",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 279.5,
+      "entryChgPct": 0.9,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3260",
+      "name": "威剛",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 342.0,
+      "entryChgPct": 3.79,
+      "signalCount": 4,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🎯 高券資比",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 286.5,
+      "entryChgPct": 0.35,
+      "signalCount": 4,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3005",
+      "name": "神基",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 122.0,
+      "entryChgPct": 0.83,
+      "signalCount": 4,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2412",
+      "name": "中華電",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 172.5,
+      "entryChgPct": 0.0,
+      "signalCount": 4,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 104.0,
+      "entryChgPct": 0.48,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🧹 融資減+法人買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 1625.0,
+      "entryChgPct": -2.99,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🛡️ 高息低PE",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 191.5,
+      "entryChgPct": 1.59,
+      "signalCount": 3,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3704",
+      "name": "合勤控",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 55.8,
+      "entryChgPct": 9.84,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 6700.0,
+      "entryChgPct": -1.47,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 225.5,
+      "entryChgPct": -1.1,
+      "signalCount": 3,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1815.0,
+      "entryChgPct": 0.55,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "🎯 高券資比",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3596",
+      "name": "智易",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 189.5,
+      "entryChgPct": 9.86,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🤝 土洋合買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3035",
+      "name": "智原",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 199.5,
+      "entryChgPct": -0.25,
+      "signalCount": 3,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2548",
+      "name": "華固",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 110.5,
+      "entryChgPct": 3.27,
+      "signalCount": 3,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1476",
+      "name": "儒鴻",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 396.5,
+      "entryChgPct": 1.54,
+      "signalCount": 3,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "8926",
+      "name": "台汽電",
+      "market": "上市",
+      "sector": "油電燃氣業",
+      "entryClose": 56.0,
+      "entryChgPct": 2.0,
+      "signalCount": 3,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "7765",
+      "name": "中華資安",
+      "market": "上市",
+      "sector": "數位雲端",
+      "entryClose": 614.0,
+      "entryChgPct": 8.29,
+      "signalCount": 3,
+      "signals": [
+        "🚀 創20日新高",
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 850.0,
+      "entryChgPct": 9.96,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📈 法人連買≥3日"
+      ]
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 4025.0,
+      "entryChgPct": 5.5,
+      "signalCount": 2,
+      "signals": [
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6446",
+      "name": "藥華藥",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 1325.0,
+      "entryChgPct": 2.71,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "📈 法人連買≥3日"
+      ]
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 1600.0,
+      "entryChgPct": 4.58,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "⚡ 營收爆發"
+      ]
+    },
+    {
+      "code": "2049",
+      "name": "上銀",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 411.0,
+      "entryChgPct": 7.45,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 3730.0,
+      "entryChgPct": -2.61,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🧹 融資減+法人買"
+      ]
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 246.0,
+      "entryChgPct": 3.36,
+      "signalCount": 2,
+      "signals": [
+        "🧹 融資減+法人買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3045",
+      "name": "台灣大",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 126.5,
+      "entryChgPct": -0.78,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5388",
+      "name": "中磊",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 93.2,
+      "entryChgPct": 9.91,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "2395",
+      "name": "研華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 818.0,
+      "entryChgPct": -4.1,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6166",
+      "name": "凌華",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 135.0,
+      "entryChgPct": -3.23,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3026",
+      "name": "禾伸堂",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 335.0,
+      "entryChgPct": -2.47,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2609",
+      "name": "陽明",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 60.8,
+      "entryChgPct": 0.83,
+      "signalCount": 2,
+      "signals": [
+        "🤝 土洋合買",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "3006",
+      "name": "晶豪科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 193.5,
+      "entryChgPct": 0.52,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6121",
+      "name": "新普",
+      "market": "上櫃",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 309.5,
+      "entryChgPct": 0.0,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6505",
+      "name": "台塑化",
+      "market": "上市",
+      "sector": "油電燃氣業",
+      "entryClose": 73.7,
+      "entryChgPct": 0.96,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4919",
+      "name": "新唐",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 123.5,
+      "entryChgPct": 9.78,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6271",
+      "name": "同欣電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 218.5,
+      "entryChgPct": 6.85,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1795",
+      "name": "美時",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 180.5,
+      "entryChgPct": 4.94,
+      "signalCount": 2,
+      "signals": [
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "market": "上市",
+      "sector": "紡織纖維",
+      "entryClose": 298.0,
+      "entryChgPct": 2.05,
+      "signalCount": 2,
+      "signals": [
+        "🐋 大戶週增吸籌",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2211",
+      "name": "長榮鋼",
+      "market": "上市",
+      "sector": "鋼鐵工業",
+      "entryClose": 78.1,
+      "entryChgPct": 2.23,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2851",
+      "name": "中再保",
+      "market": "上市",
+      "sector": "金融保險",
+      "entryClose": 42.45,
+      "entryChgPct": 0.35,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4540",
+      "name": "全球傳動",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 67.3,
+      "entryChgPct": 0.9,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6183",
+      "name": "關貿",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 127.0,
+      "entryChgPct": 9.96,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6412",
+      "name": "群電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 54.3,
+      "entryChgPct": 4.02,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5490",
+      "name": "同亨",
+      "market": "上櫃",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 57.2,
+      "entryChgPct": 7.92,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "2504",
+      "name": "國產",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 32.8,
+      "entryChgPct": 0.92,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6550",
+      "name": "北極星藥業-KY",
+      "market": "上市",
+      "sector": "生技醫療業",
+      "entryClose": 19.0,
+      "entryChgPct": 9.83,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2385",
+      "name": "群光",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 96.4,
+      "entryChgPct": -0.21,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5522",
+      "name": "遠雄",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 64.8,
+      "entryChgPct": 0.0,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3219",
+      "name": "倚強科",
+      "market": "上櫃",
+      "sector": "其他電子業",
+      "entryClose": 73.7,
+      "entryChgPct": 0.27,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2393",
+      "name": "億光",
+      "market": "上市",
+      "sector": "光電業",
+      "entryClose": 59.8,
+      "entryChgPct": -0.5,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "6186",
+      "name": "新潤",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 30.7,
+      "entryChgPct": 0.33,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "⚡ 營收爆發"
+      ]
+    },
+    {
+      "code": "1436",
+      "name": "華友聯",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 33.05,
+      "entryChgPct": 0.0,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6581",
+      "name": "鋼聯",
+      "market": "上市",
+      "sector": "綠能環保",
+      "entryClose": 109.0,
+      "entryChgPct": 0.46,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2530",
+      "name": "華建",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 17.65,
+      "entryChgPct": 0.28,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "6171",
+      "name": "大城地產",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 22.0,
+      "entryChgPct": -1.12,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3266",
+      "name": "昇陽",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 13.1,
+      "entryChgPct": -1.13,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "5523",
+      "name": "豐謙",
+      "market": "上櫃",
+      "sector": "建材營造",
+      "entryClose": 36.0,
+      "entryChgPct": -2.44,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "9941",
+      "name": "裕融",
+      "market": "上市",
+      "sector": "其他",
+      "entryClose": 68.2,
+      "entryChgPct": 0.0,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2539",
+      "name": "櫻花建",
+      "market": "上市",
+      "sector": "建材營造",
+      "entryClose": 28.5,
+      "entryChgPct": -2.73,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2258",
+      "name": "鴻華先進-創",
+      "market": "上市",
+      "sector": "汽車工業",
+      "entryClose": 26.25,
+      "entryChgPct": -1.69,
+      "signalCount": 2,
+      "signals": [
+        "⚡ 營收爆發",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2468",
+      "name": "華經",
+      "market": "上市",
+      "sector": "資訊服務業",
+      "entryClose": 70.7,
+      "entryChgPct": -1.39,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "6245",
+      "name": "立端",
+      "market": "上櫃",
+      "sector": "通信網路業",
+      "entryClose": 160.0,
+      "entryChgPct": 3.9,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "9910",
+      "name": "豐泰",
+      "market": "上市",
+      "sector": "運動休閒",
+      "entryClose": 54.0,
+      "entryChgPct": -3.74,
+      "signalCount": 2,
+      "signals": [
+        "🛡️ 高息低PE",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "3645",
+      "name": "達邁",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 51.5,
+      "entryChgPct": 8.08,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "3025",
+      "name": "星通",
+      "market": "上市",
+      "sector": "通信網路業",
+      "entryClose": 59.1,
+      "entryChgPct": 9.85,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "3532",
+      "name": "台勝科",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 194.0,
+      "entryChgPct": -3.96,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2610",
+      "name": "華航",
+      "market": "上市",
+      "sector": "航運業",
+      "entryClose": 21.55,
+      "entryChgPct": -1.6,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4968",
+      "name": "立積",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 89.2,
+      "entryChgPct": 9.99,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "📊 量增前20"
+      ]
+    },
+    {
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "sector": "電子通路業",
+      "entryClose": 85.7,
+      "entryChgPct": -0.46,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2301",
+      "name": "光寶科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 211.0,
+      "entryChgPct": -2.09,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "7750",
+      "name": "新代",
+      "market": "上市",
+      "sector": "電機機械",
+      "entryClose": 1790.0,
+      "entryChgPct": 9.82,
+      "signalCount": 2,
+      "signals": [
+        "🚀 創20日新高",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "4916",
+      "name": "事欣科",
+      "market": "上市",
+      "sector": "電腦及週邊設備業",
+      "entryClose": 112.5,
+      "entryChgPct": 1.35,
+      "signalCount": 2,
+      "signals": [
+        "🎯 高券資比",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "market": "上櫃",
+      "sector": "通信網路業",
+      "entryClose": 309.0,
+      "entryChgPct": 4.04,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "3105",
+      "name": "穩懋",
+      "market": "上櫃",
+      "sector": "半導體業",
+      "entryClose": 575.0,
+      "entryChgPct": -0.69,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🐋 大戶週增吸籌"
+      ]
+    },
+    {
+      "code": "3163",
+      "name": "波若威",
+      "market": "上櫃",
+      "sector": "通信網路業",
+      "entryClose": 374.5,
+      "entryChgPct": -1.32,
+      "signalCount": 2,
+      "signals": [
+        "📊 量增前20",
+        "🔥 周轉前20"
+      ]
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "market": "上市",
+      "sector": "電子零組件業",
+      "entryClose": 1060.0,
+      "entryChgPct": -4.5,
+      "signalCount": 2,
+      "signals": [
+        "📈 法人連買≥3日",
+        "🐋 千張大戶≥65%"
+      ]
+    },
+    {
+      "code": "2464",
+      "name": "盟立",
+      "market": "上市",
+      "sector": "其他電子業",
+      "entryClose": 191.0,
+      "entryChgPct": -2.3,
+      "signalCount": 2,
+      "signals": [
+        "🔥 周轉前20",
+        "🎯 投本比作帳"
+      ]
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "market": "上市",
+      "sector": "半導體業",
+      "entryClose": 85.9,
+      "entryChgPct": -3.05,
+      "signalCount": 2,
+      "signals": [
+        "🐋 千張大戶≥65%",
+        "🎯 投本比作帳"
+      ]
+    }
+  ]
+}

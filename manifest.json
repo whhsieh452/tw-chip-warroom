@@ -1,0 +1,18 @@
+{
+  "name": "台股籌碼戰情室",
+  "short_name": "籌碼戰情室",
+  "description": "台股盤後籌碼、大盤多空溫度計、15大排行榜、集保千張大戶與自選股健診",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F2744",
+  "theme_color": "#0F2744",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230F2744'/%3E%3Cpath d='M36 132 L76 88 L108 108 L156 52' stroke='%2338BDF8' stroke-width='14' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='156' cy='52' r='12' fill='%23FB7185'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
