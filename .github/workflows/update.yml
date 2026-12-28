@@ -1,0 +1,60 @@
+name: Update TW Chip Warroom Daily
+
+on:
+  schedule:
+    # 週一至週五 UTC 13:00 = 台灣時間 (UTC+8) 21:00（與現行排程一致）
+    - cron: '0 13 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: '手動指定交易日 (YYYYMMDD，留空則自動抓今日台灣日期)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch latest TWSE / TPEX / TAIFEX & rebuild data.json
+        run: |
+          if [ -n "${{ github.event.inputs.target_date }}" ]; then
+            python3 scripts/update_warroom.py --date "${{ github.event.inputs.target_date }}"
+          else
+            python3 scripts/update_warroom.py
+          fi
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.json data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit (market holiday or already up to date)."
+          else
+            TW_TIME=$(TZ='Asia/Taipei' date '+%Y/%m/%d %H:%M')
+            git commit -m "chore: update Taiwan chip warroom data (${TW_TIME} UTC+8)"
+            git push
+          fi
+
+      - name: Send post-market notification (optional via Secrets)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+          WATCHLIST_CODES: ${{ vars.WATCHLIST_CODES }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+        run: python scripts/notify_warroom.py
