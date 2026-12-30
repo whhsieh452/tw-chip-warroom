@@ -186,7 +186,29 @@ def fetch_taifex_pc_ratio():
 
 
 def fetch_taifex_futures_oi(target_date_str):
-    """Fetch Foreign/Trust/Dealer TAIEX Futures OI (TAIFEX OpenAPI primary -> CSV fallback)."""
+    """Fetch Foreign/Trust/Dealer TAIEX Futures OI (exact-date CSV primary -> OpenAPI OpenInterest(Net) fallback)."""
+    ymd = target_date_str.replace('-', '/')
+    ymd_compact = ymd.replace('/', '')
+    url = f'https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate={ymd}&queryEndDate={ymd}'
+    raw = http_get(url, timeout=20, retries=1, insecure=True)
+    if raw:
+        try:
+            text = raw.decode('big5', errors='ignore')
+            out = {}
+            for row in csv.reader(io.StringIO(text)):
+                if len(row) >= 14 and row[1].strip() == '臺股期貨':
+                    who = row[2].strip()
+                    net_oi = int(round(to_float(row[13])))
+                    if '外資' in who:
+                        out['foreign'] = net_oi
+                    elif '投信' in who:
+                        out['trust'] = net_oi
+                    elif '自營' in who:
+                        out['dealer'] = net_oi
+            if 'foreign' in out and (out['foreign'] != 0 or out.get('trust', 0) != 0):
+                return out
+        except Exception as e:
+            print(f'[WARN] TAIFEX futures CSV parse error: {e}')
     api_rows = fetch_json(
         'https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate',
         timeout=20, retries=1, insecure=True
@@ -195,41 +217,42 @@ def fetch_taifex_futures_oi(target_date_str):
         try:
             out = {}
             for row in api_rows:
-                cname = str(row.get('ContractCode', '') or row.get('商品名稱', ''))
-                if 'TX' in cname or '臺股期貨' in cname:
+                if str(row.get('Date', '')).strip() != ymd_compact:
+                    continue
+                cname = str(row.get('ContractCode', '') or row.get('商品名稱', '')).strip()
+                if cname == '臺股期貨':
                     who = str(row.get('Item', '') or row.get('身份別', ''))
-                    net_oi = int(round(to_float(row.get('NetOpenInterestLots', row.get('多空淨額口數', 0)))))
+                    net_oi = int(round(to_float(row.get('OpenInterest(Net)', row.get('多空淨額口數', 0)))))
                     if '外資' in who or 'Foreign' in who:
                         out['foreign'] = net_oi
                     elif '投信' in who or 'Trust' in who:
                         out['trust'] = net_oi
                     elif '自營' in who or 'Dealer' in who:
                         out['dealer'] = net_oi
-            if 'foreign' in out:
+            if 'foreign' in out and (out['foreign'] != 0 or out.get('trust', 0) != 0):
                 return out
         except Exception:
             pass
-    ymd = target_date_str.replace('-', '/')
-    url = f'https://www.taifex.com.tw/cht/3/futContractsDateDown?queryStartDate={ymd}&queryEndDate={ymd}'
-    raw = http_get(url, timeout=20, retries=1, insecure=True)
-    if not raw:
-        return None
-    try:
-        text = raw.decode('big5', errors='ignore')
-        out = {}
-        for row in csv.reader(io.StringIO(text)):
-            if len(row) >= 14 and '臺股期貨' in row[1]:
-                who = row[2].strip()
-                net_oi = int(round(to_float(row[13])))
-                if '外資' in who:
-                    out['foreign'] = net_oi
-                elif '投信' in who:
-                    out['trust'] = net_oi
-                elif '自營' in who:
-                    out['dealer'] = net_oi
-        return out if 'foreign' in out else None
-    except Exception as e:
-        print(f'[WARN] TAIFEX futures OI parse error: {e}')
+    return None
+
+
+def fetch_tpex_index(target_ymd):
+    """Fetch official TPEX OTC Index close & daily change from TPEX OpenAPI."""
+    rows = fetch_json('https://www.tpex.org.tw/openapi/v1/tpex_index', timeout=15, retries=2)
+    if isinstance(rows, list) and rows:
+        match = None
+        for r in rows:
+            if str(r.get('Date', '')).strip() == target_ymd:
+                match = r
+                break
+        if match is None:
+            match = rows[-1]
+        cl = to_float(match.get('Close'))
+        chg = to_float(match.get('Change'))
+        if cl > 0:
+            prev = cl - chg
+            pct = round(chg / prev * 100.0, 2) if prev > 0 else 0.0
+            return {'close': round(cl, 2), 'chg': round(chg, 2), 'chgPct': pct}
     return None
 
 
@@ -313,17 +336,12 @@ def calc_streak(days_arr):
 
 def main():
     now_tw = dt.datetime.now(TZ_TW)
-    target_ymd = os.environ.get('TARGET_DATE', '').replace('-', '').replace('/', '').strip() or now_tw.strftime('%Y%m%d')
+    explicit_ymd = os.environ.get('TARGET_DATE', '').replace('-', '').replace('/', '').strip()
     for i, a in enumerate(sys.argv[1:]):
         if a == '--date' and i + 2 <= len(sys.argv) - 1:
-            target_ymd = sys.argv[i + 2].replace('-', '').replace('/', '')
+            explicit_ymd = sys.argv[i + 2].replace('-', '').replace('/', '')
 
-    ref_dt = dt.datetime.strptime(target_ymd, '%Y%m%d').date()
-    date_slash = ref_dt.strftime('%Y/%m/%d')
-    md_str = ref_dt.strftime('%m/%d')
     updated_at = now_tw.strftime('%Y/%m/%d %H:%M')
-
-    print(f'=== 台股籌碼戰情室自動更新 ({date_slash}, run at {updated_at} UTC+8) ===')
 
     # Load previous data.json as safe fallback baseline
     prev_data = {}
@@ -331,22 +349,47 @@ def main():
         with open(DATA_JSON, 'r', encoding='utf-8') as f:
             prev_data = json.load(f)
 
-    # 1. Verify trading day via TWSE MI_INDEX (with 0-rows holiday safety gate!)
-    mi_idx = fetch_json(
-        f'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date={target_ymd}&type=ALLBUT0999&response=json'
-    )
-    tables = (mi_idx or {}).get('tables', [])
-    close_tbl = None
-    for tb in tables:
-        if '每日收盤行情' in str(tb.get('title', '')):
-            close_tbl = tb
+    # 1. Verify trading day via TWSE MI_INDEX (with 0-rows holiday gate + auto-backtrack if Actions delayed past midnight)
+    def extract_close_rows(mi_obj):
+        tbs = (mi_obj or {}).get('tables', [])
+        for tb in tbs:
+            if '每日收盤行情' in str(tb.get('title', '')):
+                return tb.get('data', [])
+        return tbs[8].get('data', []) if len(tbs) >= 9 else []
+
+    if explicit_ymd:
+        probe_dates = [dt.datetime.strptime(explicit_ymd, '%Y%m%d').date()]
+    else:
+        probe_dates = [now_tw.date() - dt.timedelta(days=k) for k in range(5)]
+
+    mi_idx, close_rows, ref_dt = None, [], None
+    for cand_dt in probe_dates:
+        if not explicit_ymd and (cand_dt.weekday() >= 5 or cand_dt in TW_HOLIDAYS):
+            continue
+        cand_ymd = cand_dt.strftime('%Y%m%d')
+        cand_mi = fetch_json(
+            f'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date={cand_ymd}&type=ALLBUT0999&response=json'
+        )
+        cand_rows = extract_close_rows(cand_mi) if (cand_mi and cand_mi.get('stat') == 'OK') else []
+        if len(cand_rows) >= 500:
+            mi_idx, close_rows, ref_dt = cand_mi, cand_rows, cand_dt
             break
-    if close_tbl is None and len(tables) >= 9:
-        close_tbl = tables[8]
-    close_rows = (close_tbl or {}).get('data', [])
-    if not mi_idx or mi_idx.get('stat') != 'OK' or len(close_rows) < 500:
-        print(f'[INFO] {date_slash} 非台灣股市開盤交易日或盤後資料尚未公布 (stat={mi_idx.get("stat") if mi_idx else "None"}, close_rows={len(close_rows)} < 500)，略過更新並保留原 data.json。')
+        print(f'[INFO] 探測 {cand_dt.strftime("%Y/%m/%d")} 無收盤資料 (close_rows={len(cand_rows)} < 500)...')
+        if explicit_ymd:
+            break
+        time.sleep(0.4)
+
+    if not ref_dt or len(close_rows) < 500:
+        print(f'[INFO] 非台灣股市開盤交易日或盤後資料尚未公布，略過更新並保留原 data.json。')
         return
+
+    target_ymd = ref_dt.strftime('%Y%m%d')
+    date_slash = ref_dt.strftime('%Y/%m/%d')
+    md_str = ref_dt.strftime('%m/%d')
+    if not explicit_ymd and prev_data.get('date') == date_slash and (prev_data.get('sentiment', {}).get('foreignFuturesOi', 0) != 0):
+        print(f'[INFO] 最新已公布交易日 {date_slash} 已是最新狀態，略過重複更新。')
+        return
+    print(f'=== 台股籌碼戰情室自動更新 ({date_slash}, run at {updated_at} UTC+8) ===')
     data_health = {'twse': 'ok', 'tpex': 'degraded', 'taifex': 'fallback', 'fx': 'fallback', 'tdcc': 'cached'}
 
     # 2. Fetch core TWSE & TPEX endpoints
@@ -477,7 +520,9 @@ def main():
     if daytrade and daytrade.get('tables'):
         try:
             t0 = daytrade['tables'][0].get('data', [])
-            if t0 and len(t0) >= 2:
+            if t0 and len(t0[0]) >= 6:
+                dt_pct_val = round((to_float(t0[0][3]) + to_float(t0[0][5])) / 2.0, 2)
+            elif t0 and len(t0) >= 2:
                 dt_pct_val = round(to_float(t0[1][1]), 2)
         except Exception:
             pass
@@ -503,10 +548,10 @@ def main():
         if len(pm_rows) >= 3:
             prev_amt_chg_yi = round((to_float(pm_rows[2][5]) - to_float(pm_rows[2][4])) / 1e5, 2)
             prev_lots_chg = int(round(to_float(pm_rows[0][5]) - to_float(pm_rows[0][4])))
-    is_fake_wash = (twse_margin_diff_yi <= -5.0 and twse_margin_lots_diff >= 10000)
+    is_fake_wash = (twse_margin_diff_yi < 0 and twse_margin_lots_diff > 0)
     if is_fake_wash:
-        ms_status = '減錢增張（假減肥）'
-        ms_note = f'{md_str} 融資金額減少 {twse_margin_diff_yi:+.2f} 億但張數反增 {twse_margin_lots_diff:+,d} 張，高價股停損、散戶轉進低價股，籌碼未真正清洗！'
+        ms_status = '減錢增張（假減肥警訊）' if twse_margin_lots_diff >= 10000 else '減錢增張（微幅假減肥）'
+        ms_note = f'{md_str} 融資金額減少 {twse_margin_diff_yi:+.2f} 億但張數反增 {twse_margin_lots_diff:+,d} 張，高價股融資續退、散戶轉進中低價股，籌碼未真正清洗。'
     elif twse_margin_diff_yi > 0 and twse_margin_lots_diff < 0:
         ms_status = '增錢減張（換股偏高價）'
         ms_note = f'{md_str} 融資金額 {twse_margin_diff_yi:+.2f} 億但張數減 {twse_margin_lots_diff:+,d} 張，籌碼向中高價主流股集中。'
@@ -979,6 +1024,8 @@ def main():
     taiex_chg = to_float(last_fmt[5]) if last_fmt else 0.0
     taiex_chg_pct = round(taiex_chg / (taiex_close - taiex_chg) * 100.0, 2) if (taiex_close - taiex_chg) > 0 else 0.0
     today_val = round(to_float(last_fmt[2]) / 1e8, 1) if last_fmt else prev_data.get('todayValYi', 0)
+    avg5_val = (sum(to_float(r[2]) / 1e8 for r in fmt_rows[-5:]) / len(fmt_rows[-5:])) if fmt_rows else today_val
+    val_vs_avg5_pct = round((today_val / avg5_val - 1.0) * 100.0, 1) if avg5_val > 0 else 0.0
 
     # BFI82U
     f_yi, t_yi, d_prop_yi, d_hedge_yi = 0.0, 0.0, 0.0, 0.0
@@ -1033,7 +1080,7 @@ def main():
     q_fx = q_fx_cbc or fetch_yahoo_quote('TWD=X')
     if q_fx:
         data_health['fx'] = 'ok'
-    q_otc = fetch_yahoo_quote('^TWOII')
+    q_otc = fetch_tpex_index(target_ymd)
 
     sox_chg = round(q_sox['chgPct'], 2) if q_sox else prev_gb.get('soxChgPct', 0.0)
     tsm_adr_usd = round(q_tsm['close'], 2) if q_tsm else prev_gb.get('tsmAdrUsd', 358.0)
@@ -1161,6 +1208,47 @@ def main():
         })
     punish_calendar.sort(key=lambda x: (x['remDays'], x['code']))
 
+    # Compute dynamic ex-TSM index estimate & rolling upcoming 5-trading-day events
+    tsm_chg_ntd = price_map.get('2330', {}).get('chg', 0.0)
+    ex_tsm_chg = round(taiex_chg - tsm_chg_ntd * 8.1, 2)
+    prev_ex_cl = prev_sent.get('structure', {}).get('exTsmClose', 21000.0) or 21000.0
+    ex_tsm_close = round(prev_ex_cl + ex_tsm_chg, 2)
+    ex_tsm_chg_pct = round(ex_tsm_chg / prev_ex_cl * 100.0, 2) if prev_ex_cl > 0 else 0.0
+
+    wd_names = ['一', '二', '三', '四', '五', '六', '日']
+    upcoming_events = []
+    cur_ev = ref_dt + dt.timedelta(days=1)
+    for _ in range(10):
+        if len(upcoming_events) >= 5:
+            break
+        d_lbl = f'{cur_ev.strftime("%m/%d")} ({wd_names[cur_ev.weekday()]})'
+        if cur_ev in TW_HOLIDAYS:
+            upcoming_events.append({'date': d_lbl, 'tag': '國定休市', 'tone': 'sky', 'title': '台灣股市休市日', 'desc': '證交所與櫃買中心休市，留意歐美股市與 ADR 連動變化。'})
+        elif cur_ev.weekday() < 5:
+            rel_hits = [p['name'] for p in punish_calendar if p.get('release') == cur_ev.strftime('%m/%d')]
+            if cur_ev.weekday() == 2:
+                is_monthly = (15 <= cur_ev.day <= 21)
+                upcoming_events.append({
+                    'date': d_lbl, 'tag': '月選結算' if is_monthly else '週選結算', 'tone': 'amber',
+                    'title': '台指期貨與月選擇權結算日' if is_monthly else '台指週選擇權結算日',
+                    'desc': '留意結算日 13:00–13:30 尾盤權值股波動與外資未平倉轉倉動向。'
+                })
+            elif rel_hits:
+                upcoming_events.append({
+                    'date': d_lbl, 'tag': '處置出關', 'tone': 'purple',
+                    'title': f'處置股解禁日（{"、".join(rel_hits[:3])}{"等" if len(rel_hits) > 3 else ""}）',
+                    'desc': f'共 {len(rel_hits)} 檔個股結束分盤交易恢復正常撮合，留意流動性釋放與籌碼換手。'
+                })
+            elif (cur_ev + dt.timedelta(days=1)).month != cur_ev.month:
+                upcoming_events.append({
+                    'date': d_lbl, 'tag': '月底作帳', 'tone': 'rose',
+                    'title': '月底收月線＆投信集團作帳日',
+                    'desc': '留意投信高投本比個股尾盤作帳與結帳調節波動。'
+                })
+        cur_ev += dt.timedelta(days=1)
+    if not upcoming_events:
+        upcoming_events = prev_data.get('upcomingEvents', [])
+
     # 20. Assemble & Save data.json
     new_data = {
         'date': date_slash,
@@ -1174,7 +1262,7 @@ def main():
         'taiexChg': taiex_chg,
         'taiexChgPct': taiex_chg_pct,
         'todayValYi': today_val,
-        'valVsAvg5Pct': 0.0,
+        'valVsAvg5Pct': val_vs_avg5_pct,
         'globalBar': {
             'soxChgPct': sox_chg, 'tsmAdrUsd': tsm_adr_usd, 'tsmAdrChgPct': tsm_adr_chg,
             'tsmAdrTwd': tsm_adr_twd, 'tsmAdrPremium': tsm_adr_prem,
@@ -1205,9 +1293,9 @@ def main():
             'retailTmfPct': ret_tmf, 'retailTmfPrev': prev_sent.get('retailTmfPct', ret_tmf),
             'foreignTri': {'spotYi': f_yi, 'futuresYi': fut_yi, 'optionsYi': opt_yi, 'totalYi': ftri},
             'structure': {
-                'exTsmClose': prev_sent.get('structure', {}).get('exTsmClose', 0),
-                'exTsmChg': prev_sent.get('structure', {}).get('exTsmChg', 0),
-                'exTsmChgPct': prev_sent.get('structure', {}).get('exTsmChgPct', 0),
+                'exTsmClose': ex_tsm_close,
+                'exTsmChg': ex_tsm_chg,
+                'exTsmChgPct': ex_tsm_chg_pct,
                 'otcClose': otc_close, 'otcChg': otc_chg, 'otcChgPct': otc_chg_pct,
                 'otcValYi': round(tpex_val_ntd / 1e8, 1),
                 'govBankYi': prev_sent.get('structure', {}).get('govBankYi', 0),
@@ -1259,7 +1347,7 @@ def main():
         'themesRanked': themes_ranked,
         'allSectorsQuad': [a for a in sec_list if a['count'] >= 5],
         'punishCalendar': punish_calendar,
-        'upcomingEvents': prev_data.get('upcomingEvents', []),
+        'upcomingEvents': upcoming_events,
         'stocks': stocks_dict,
     }
 
