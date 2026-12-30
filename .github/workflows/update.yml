@@ -2,8 +2,9 @@ name: Update TW Chip Warroom Daily
 
 on:
   schedule:
-    # 週一至週五 UTC 13:00 = 台灣時間 (UTC+8) 21:00（與現行排程一致）
-    - cron: '0 13 * * 1-5'
+    # 避開 GitHub 整點尖峰塞車：台灣時間 19:23 (UTC 11:23) 主跑 + 21:37 (UTC 13:37) 備援補跑
+    - cron: '23 11 * * 1-5'
+    - cron: '37 13 * * 1-5'
   workflow_dispatch:
     inputs:
       target_date:
