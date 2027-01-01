@@ -482,11 +482,11 @@ def main():
     for row in twse_rev:
         c = str(row.get('公司代號', '')).strip()
         if c:
-            rev_map[c] = {'revYi': round(to_float(row.get('營業收入-當月營收')) / 1e5, 2), 'yoy': round(to_float(row.get('營業收入-去年同月增減(%)')), 2)}
+            rev_map[c] = {'revYi': round(to_float(row.get('營業收入-當月營收')) / 1e5, 2), 'yoy': round(to_float(row.get('營業收入-去年同月增減(%)')), 2), 'cumYoy': round(to_float(row.get('累計營業收入-前期比較增減(%)')), 2)}
     for row in tpex_rev:
         c = str(row.get('公司代號', row.get('SecuritiesCompanyCode', ''))).strip()
         if c:
-            rev_map[c] = {'revYi': round(to_float(row.get('營業收入-當月營收')) / 1e5, 2), 'yoy': round(to_float(row.get('營業收入-去年同月增減(%)')), 2)}
+            rev_map[c] = {'revYi': round(to_float(row.get('營業收入-當月營收')) / 1e5, 2), 'yoy': round(to_float(row.get('營業收入-去年同月增減(%)')), 2), 'cumYoy': round(to_float(row.get('累計營業收入-前期比較增減(%)')), 2)}
 
     # 6. Notice & Punish
     notice_map, punish_map = {}, {}
@@ -758,7 +758,7 @@ def main():
         mg = margin_map.get(c, {'mBal': 0, 'mChg': 0, 'sBal': 0, 'sChg': 0, 'shortRatio': 0.0})
         sbl = sbl_map.get(c, {'sblBalLots': 0, 'sblChgLots': 0})
         pe = pe_map.get(c, {'pe': 0.0, 'dy': 0.0, 'pb': 0.0})
-        rv = rev_map.get(c, {'revYi': 0.0, 'yoy': 0.0})
+        rv = rev_map.get(c, {'revYi': 0.0, 'yoy': 0.0, 'cumYoy': 0.0})
         pst = prev_stocks.get(c, {})
 
         pv_lots = prev_vol_lots_map.get(c, 0)
@@ -836,7 +836,7 @@ def main():
         ins = inst_map.get(c, {'f5': 0, 't5': 0, 'd5': 0, 'f1': 0, 't1': 0, 'd1': 0, 'fDays': [0], 'tDays': [0], 'fStreak': 0, 'tStreak': 0, 'cStreak': 0})
         mg = margin_map.get(c, {'mBal': 0, 'mChg': 0, 'sBal': 0, 'sChg': 0, 'shortRatio': 0.0})
         pe = pe_map.get(c, {'pe': 0.0, 'dy': 0.0, 'pb': 0.0})
-        rv = rev_map.get(c, {'revYi': 0.0, 'yoy': 0.0})
+        rv = rev_map.get(c, {'revYi': 0.0, 'yoy': 0.0, 'cumYoy': 0.0})
         pst = prev_stocks.get(c, {})
         pv_lots = prev_vol_lots_map.get(c, 0)
         vol_ratio = round(vol_lots / pv_lots, 2) if pv_lots > 0 else 1.0
@@ -963,9 +963,16 @@ def main():
         nav = to_float(it.get('f'))
         prem = round(to_float(it.get('g')), 2)
         ins = inst_map.get(code, {'f1': 0, 't1': 0, 'd1': 0})
+        day_it = twse_by_code.get(code, {}) if 'twse_by_code' in locals() else {}
+        e_close = price if price > 0 else to_float(day_it.get('ClosingPrice'))
+        e_chg = to_float(day_it.get('Change'))
+        e_prev = e_close - e_chg if (e_close > 0 and e_close != e_chg) else e_close
+        e_chg_pct = round(e_chg / e_prev * 100.0, 2) if e_prev > 0 else 0.0
+        e_val_yi = round(to_float(day_it.get('TradeValue')) / 1e8, 2)
         etf_list.append({
             'code': code, 'name': name, 'cat': cat,
-            'close': price, 'nav': nav, 'premPct': prem,
+            'close': e_close, 'nav': nav, 'premPct': prem,
+            'chgPct': e_chg_pct, 'valYi': e_val_yi,
             'f1dLots': int(round(ins['f1'] / 1000.0)), 't1dLots': int(round(ins['t1'] / 1000.0)),
             'd1dLots': int(round(ins['d1'] / 1000.0)),
         })
@@ -995,22 +1002,33 @@ def main():
         }
         stocks_dict[s['code']] = s
 
-    # 16. Sector Heatmap & Quadrant
+    # 16. Sector Heatmap & Quadrant (with topStocks for UI detail table!)
     sec_agg = {}
     for s in all_stocks:
-        a = sec_agg.setdefault(s['sector'], {'id': s['sector'], 'name': s['sector'], 'count': 0, 'chgSum': 0.0, 'foreign': 0.0, 'trust': 0.0, 'total': 0.0})
+        a = sec_agg.setdefault(s['sector'], {'id': s['sector'], 'name': s['sector'], 'count': 0, 'chgSum': 0.0, 'foreign': 0.0, 'trust': 0.0, 'total': 0.0, 'members': []})
         a['count'] += 1
         a['chgSum'] += s['chgPct']
         a['foreign'] += s['f5dYi']
         a['trust'] += s['t5dYi']
         a['total'] += s['f5dYi'] + s['t5dYi']
+        a['members'].append(s)
     sec_list = []
     for a in sec_agg.values():
         if a['count'] >= 3:
+            desc = a['total'] >= 0
+            top_m = sorted(a['members'], key=lambda x: x['f5dYi'] + x['t5dYi'], reverse=desc)[:6]
             sec_list.append({
                 'id': a['id'], 'name': a['name'], 'count': a['count'],
                 'avgChg': round(a['chgSum'] / a['count'], 2),
                 'foreign': round(a['foreign'], 2), 'trust': round(a['trust'], 2), 'total': round(a['total'], 2),
+                'topStocks': [{
+                    'code': x['code'], 'name': x['name'], 'market': x['market'],
+                    'foreign': round(x['f5dYi'], 2), 'trust': round(x['t5dYi'], 2),
+                    'total': round(x['f5dYi'] + x['t5dYi'], 2),
+                    'chgPct': round(x['chgPct'], 2), 'turnoverRate': round(x['turnoverPct'], 2),
+                    'valYi': round(x['valYi'], 2), 'isNotice': x['isNotice'], 'isPunish': x['isPunish'],
+                    'dayTradePct': round(x['dayTradePct'], 1),
+                } for x in top_m],
             })
     sec_list.sort(key=lambda x: x['total'], reverse=True)
     buy_sectors = sec_list[:6]
@@ -1350,6 +1368,16 @@ def main():
         'upcomingEvents': upcoming_events,
         'stocks': stocks_dict,
     }
+
+    for _s in stocks_dict.values():
+        _s['turnoverRate'] = _s.get('turnoverPct', 0.0)
+        _s['yield'] = _s.get('dy', 0.0)
+        _s['f1dYi'] = round(_s.get('f1dLots', 0) * _s.get('close', 0.0) / 100000.0, 2)
+        _s['t1dYi'] = round(_s.get('t1dLots', 0) * _s.get('close', 0.0) / 100000.0, 2)
+        _s['coBuyYi'] = round((max(0, _s.get('f1dLots', 0)) + max(0, _s.get('t1dLots', 0))) * _s.get('close', 0.0) / 100000.0, 2)
+        _s['clashYi'] = round(abs(_s.get('f1dLots', 0) - _s.get('t1dLots', 0)) * _s.get('close', 0.0) / 100000.0, 2)
+        _rv = rev_map.get(_s['code'], {})
+        _s['rev'] = {'rev_yi': _s.get('revYi', 0.0), 'yoy': _s.get('revYoy', 0.0), 'cum_yoy': _rv.get('cumYoy', _s.get('revYoy', 0.0))}
 
     with open(DATA_JSON, 'w', encoding='utf-8') as f:
         json.dump(new_data, f, ensure_ascii=False)

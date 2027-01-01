@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tw-chip-warroom-v4';
+const CACHE_NAME = 'tw-chip-warroom-v5';
 const CORE_ASSETS = ['./', './index.html', './data.json', './manifest.json'];
 
 self.addEventListener('install', event => {
